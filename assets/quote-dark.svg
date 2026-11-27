@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 118" width="680" role="img" aria-labelledby="quote-title-dark">
+  <title id="quote-title-dark">You don't need to be intelligent — you just have to be consistent. — Rajat</title>
+  <defs>
+    <linearGradient id="q-accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" />
+      <stop offset="100%" stop-color="#1DA1F2" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  <style>
+    .q-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, Helvetica, Arial, sans-serif; }
+    .q-mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="758" height="116" rx="10" fill="#0D1117" stroke="#21262D" stroke-width="1" />
+  <rect x="1" y="22" width="3.5" height="74" rx="1.75" fill="#58A6FF" />
+  <text x="28" y="54" class="q-text" font-size="38" font-weight="700" fill="#58A6FF" opacity="0.35">“</text>
+  <text x="58" y="55" class="q-text" font-size="17.5" font-style="italic" font-weight="600" fill="#E6EDF3">
+    You don’t need to be intelligent — you just have to be consistent.
+  </text>
+  <line x1="58" y1="74" x2="260" y2="74" stroke="url(#q-accent-dark)" stroke-width="1" />
+  <text x="58" y="94" class="q-mono" font-size="12.5" font-weight="600" fill="#58A6FF" letter-spacing="0.4">— Rajat</text>
+</svg>

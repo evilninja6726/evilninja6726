@@ -310,7 +310,11 @@ live_app:    fablearc.vercel.app
 <!-- ============================================================ -->
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=react)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quote-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/quote-light.svg" />
+  <img alt="You don't need to be intelligent — you just have to be consistent. — Rajat" src="./assets/quote-dark.svg" width="680" />
+</picture>
 
 </div>
 
