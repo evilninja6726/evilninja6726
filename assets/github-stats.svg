@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="185" viewBox="0 0 440 185" role="img" aria-label="Rajat's GitHub Stats">
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="439" height="184" rx="8" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <text x="20" y="30" class="t" font-size="16" font-weight="700" fill="#58A6FF">Rajat's GitHub Overview</text>
+  <circle cx="24" cy="54" r="3.2" fill="#1DA1F2"/><text x="36" y="58" class="t" font-size="13" font-weight="600" fill="#C9D1D9">Original Public Repos:</text><text x="295" y="58" text-anchor="end" class="t" font-size="13" font-weight="700" fill="#FFFFFF">26</text><circle cx="24" cy="78" r="3.2" fill="#1DA1F2"/><text x="36" y="82" class="t" font-size="13" font-weight="600" fill="#C9D1D9">Total Public Commits:</text><text x="295" y="82" text-anchor="end" class="t" font-size="13" font-weight="700" fill="#FFFFFF">330+</text><circle cx="24" cy="102" r="3.2" fill="#1DA1F2"/><text x="36" y="106" class="t" font-size="13" font-weight="600" fill="#C9D1D9">Active 2026 Systems:</text><text x="295" y="106" text-anchor="end" class="t" font-size="13" font-weight="700" fill="#FFFFFF">6</text><circle cx="24" cy="126" r="3.2" fill="#1DA1F2"/><text x="36" y="130" class="t" font-size="13" font-weight="600" fill="#C9D1D9">Shipped App Releases:</text><text x="295" y="130" text-anchor="end" class="t" font-size="13" font-weight="700" fill="#FFFFFF">7 (APK + macOS)</text><circle cx="24" cy="150" r="3.2" fill="#1DA1F2"/><text x="36" y="154" class="t" font-size="13" font-weight="600" fill="#C9D1D9">Java DSA Solutions:</text><text x="295" y="154" text-anchor="end" class="t" font-size="13" font-weight="700" fill="#FFFFFF">461</text>
+  <!-- Right Ring Badge -->
+  <g transform="translate(368, 102)">
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#161B22" stroke-width="6"/>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#1DA1F2" stroke-width="6" stroke-dasharray="205 240" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="-2" text-anchor="middle" class="t" font-size="18" font-weight="800" fill="#58A6FF">6+ Yrs</text>
+    <text x="0" y="15" text-anchor="middle" class="t" font-size="9.5" font-weight="600" fill="#8B949E">BACKEND</text>
+  </g>
+</svg>
